@@ -128,3 +128,145 @@ q:after {
     content: '';
     content: none;
 }
+
+#home-content {
+    max-width: 80%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    text-shadow: 0px 3px 3px rgba(0, 0, 0, .3);
+}
+
+
+
+#home-text {
+
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 50%;
+}
+
+#home h1 span {
+    color: #18191B;
+    font-family: 'Times New Roman', sans-serif;
+}
+
+#home h1:first-of-type {
+    text-shadow: none;
+    font-size: 4rem;
+    margin-bottom: 5%;
+}
+
+#home-img {
+    width: 50%;
+    height: 50%;
+}
+
+#home-button {
+    font-size: 1.5rem;
+    font-weight: 700;
+    width: fit-content;
+    text-decoration: none;
+    border: 2px solid white;
+    border-radius: 10px;
+    display: inline;
+    margin: 30px 0;
+    background-color: transparent;
+    padding: 13px 32px;
+    border-radius: 40px;
+    color: white;
+    text-shadow: none;
+    transition-property: background-color, transform;
+    transition-duration: 200ms;
+    background-color: white;
+    color: #f2b220;
+}
+
+#home h1 img {
+    transform: translateY(0.12em);
+    width: 1em;
+    height: 1em;
+}
+
+#home-button:hover {
+    background-color: #f2b220;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 0.2em 0.3em -0.1em #ffbe0b;
+}
+
+#home-button:active {
+    background-color: #f2b220;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 0.2em 0.3em -0.1em #ffbe0b;
+}
+
+#home-p {
+    text-shadow: 0px 3px 3px rgba(0, 0, 0, .3);
+    color: white;
+    font-size: 1.5em;
+    line-height: 1.75;
+}
+
+h1 {
+    font-size: 3em;
+    line-height: 1.3;
+    font-weight: 700;
+}
+
+h2 {
+    font-size: 2.5em;
+    font-weight: 500;
+    color: white;
+    text-shadow: none;
+    line-height: 1.3;
+
+}
+
+h3 {
+    font-size: 20px;
+    margin: 5px 0;
+}
+
+p {
+    font-size: 1.2em;
+    line-height: 1.75;
+    color: #ababab;
+    margin-top: 25px;
+}
+
+img {
+    max-width: 100%;
+}
+
+#about {
+    background-color: #18191B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-bottom: 100px;
+}
+
+#about-content {
+    max-width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#about-img {
+    width: 50%;
+    height: 50%;
+}
+
+#about-text {
+    color: white;
+    display: flex;
+    flex-direction: column;
+    width: 45%;
+    height: 50%;
+}
