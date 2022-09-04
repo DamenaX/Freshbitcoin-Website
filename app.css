@@ -380,3 +380,43 @@ input[type="checkbox"] {
     transform: translateY(-5px);
     box-shadow: 0px 15px 39px 0px rgb(255 255 255 / 10%);
 }
+
+#contact {
+    background-color: #18191B;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    padding-bottom: 100px;
+}
+
+#contact-content {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    flex-direction: column;
+    max-width: 80%;
+}
+
+#contact-row {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.tab {
+    text-align: center;
+    background-color: #222324;
+    margin: 1.07em;
+    padding: 2em 0;
+    transition-property: transform, box-shadow;
+    transition-duration: 200ms;
+}
+
+.tab p {
+    margin-top: 0.5em;
+}
+#contact h4 {
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin-top: 0.5em;
+}
