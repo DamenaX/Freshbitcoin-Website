@@ -1,0 +1,355 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+html {
+    font-family: 'Roboto', sans-serif;
+}
+
+#top-section {
+    height: 60vh;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    background-color: #111111;
+    color: white;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Oswald', sans-serif;
+    text-shadow: 0px 3px 3px rgba(0, 0, 0, .3);
+}
+
+#top-section h1{
+    font-size: 4rem;
+    font-weight: 700;
+}
+
+#top-section h2 {
+    font-size: 2rem;
+    margin-top: 0.5em;
+    font-family: 'Roboto', sans-serif;
+
+}
+
+.bottom-section {
+    background-color: #18191B;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 100px;
+    padding-top: 50px;
+    width: 100%;
+    
+}
+
+.card img{
+    margin-bottom: 20px;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid #219ebc;
+}
+
+.card-container {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    text-align: center;
+    background-color: #222324;
+    width: 240px;
+    margin: 40px;
+    padding: 20px;
+    border-radius: 5%;
+    transition-property: transform, box-shadow;
+    transition-duration: 200ms;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 15px 39px 0px rgb(255 255 255 / 10%);
+}
+
+.card h3 {
+    color: white;
+    font-size: 1.3rem;
+    font-weight: 500;
+    margin: 30px 0;
+}
+
+.card p {
+    color: #ababab;
+    line-height: 1.3;
+    font-size: 1.1rem;
+}
+/* ----Start of Heading CSS---  */
+@media (max-width: 480px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    h2 {
+        text-align: center;
+    }
+}
+
+header {
+    /* height: 100px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background-color: #18191B;
+}
+
+#image-container {
+    display: flex;
+    justify-content: flex-start;
+    width: 40%;
+    height: 100%;
+    align-items: center;
+}
+
+#header-logo {
+    width: 70px;
+    height: 70px;    
+}
+
+li {
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(240, 225, 225);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.burger-line {
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    margin: 5px;
+    transition-property: transform;
+    transition-duration: 350ms; 
+}
+
+#burger-stack {
+    display: none;
+}
+
+@media (max-width: 860px) {
+    
+    #header-shower:checked ~ header {
+        position:fixed;
+        left:0;
+        right:0;
+    }
+
+    #burger-stack {
+        display: inline-block;
+    }
+    header {
+        justify-content: space-between;
+    }
+    #nav-ul {
+        position: fixed;
+        top: 70px;
+        width: 0%;
+        height: 100%;
+        overflow: hidden;
+        left: 0;
+        background-color:#18191bd6;
+        flex-direction: column;
+        justify-content: space-evenly;
+        transition-property: width;
+        transition-duration: 300ms;
+        align-items: center;
+
+    }
+
+    #burger:checked ~ ul {
+        width: 70%;
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(2){
+        display:none;
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(1) {
+        transform: translateY(10px) rotate(225deg);
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(3) {
+        transform: rotate(-225deg);
+    }
+
+    li a div {
+        display: none;
+    }
+}
+
+li a div {
+    width: 0;
+    margin-top: 10%;
+    height: 1px;
+    background-color: white;
+    transition-property: width;
+    transition-duration: 200ms;
+}
+
+li a:hover div {
+    width: 100%;
+}
+
+li a:hover {
+    color: white;
+}
+
+input[type=checkbox] {
+    display: none;
+}
+
+/* ----End of Heading CSS---  */
