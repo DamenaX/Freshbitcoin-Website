@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta name="viewport" content="width=device-width">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Freshbitcoin</title>
+    <link rel="stylesheet" href="presale.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function copy(copyId) {
+            let inputElement = document.createElement("input");
+            inputElement.type = "text";
+            let copyText = document.getElementById(copyId).innerHTML;
+            inputElement.value = copyText;
+            document.body.appendChild(inputElement);
+            inputElement.select();
+            document.execCommand('copy');
+
+            document.body.removeChild(inputElement);
+
+
+            
+            document.getElementById("copied-shower").checked = true;
+
+            setTimeout(function () {
+                document.getElementById("copied-shower").checked = false;
+            }, 2000);
+        }
+    </script>
+
+    <script>
+        function isChecked() {
+            if (document.getElementById("burger").checked) {
+                document.getElementById("header-shower").checked = true;
+                document.getElementById("main").style.paddingTop = "100px";
+
+            }
+            else {
+                document.getElementById("header-shower").checked = false;
+                document.getElementById("main").style.paddingTop = "30px";
+            }
+        }
+    </script>
+    <input type="checkbox" id="header-shower">
+    <header>
+        <div id="image-container">
+            <img src="FBTC.png" id="header-logo">
+        </div>
+        <input type="checkbox" id="burger" onclick="isChecked()">
+        <ul id="nav-ul">
+            <li><a href="index.html#home">Home
+                    <div class="underline"></div>
+                </a>
+
+            </li>
+            <li><a href="index.html#about">About
+                    <div class="underline"></div>
+                </a>
+
+            </li>
+            <li><a href="team.html">Team
+                    <div class="underline"></div>
+                </a>
+
+                </div>
+            </li>
+            <li><a href="presale.html">Presale
+                    <div class="underline"></div>
+                </a>
+
+            </li>
+            <li><a href="whitepaper.pdf">Whitepaper
+                    <div class="underline"></div>
+                </a>
+
+            </li>
+        </ul>
+        <label for="burger" id="burger-stack">
+            <div class="burger-line"></div>
+            <div class="burger-line"></div>
+            <div class="burger-line"></div>
+        </label>
+    </header>
+
+
+    <section id="main">
+        <div id="main-content">
+            <div id="info">
+                <h1>FRESH<span style="color: black; font-family: 'Times New Roman', Times, serif">Bitcoin</span></h1>
+                <p>Revolutionizing Bitcoin to adapt to Web 3.0 and improving the network's efficiency, speed, and cost
+                    while giving enthusiasts a chance to join early.</p>
+
+                <ul>
+                    <li>34X faster</li>
+                    <li>Significantly Less Fees</li>
+                    <li>DeFi and Web 3.0 Compatible</li>
+                    <li>100% Fair for All</li>
+                </ul>
+                <a id="whitepaper-button" href="whitepaper.pdf" style="text-decoration: none"> WHITEPAPER </a>
+            </div>
+            <div id="presale">
+                <div id="presale-box">
+                    <div id="presale-text">
+                        <h2>Pre-sale <span>IS LIVE</span></h2>
+                        <h1>CURRENT BONUS: 30%</h1>
+                        <p>Pre-sale Price: 1BNB = 92FBTC</p>
+                    </div>
+                    <div id="buy">
+                        <h3>BUY FBTC</h3>
+                        <div id="contract-box">
+                            <span id="contract">0xc8B13c495CF1F7420406d2DfC6ee6A6fA746cD5F</span>
+                            <div id="copy">
+                                <p id="contract-text">0xc8B13c495CF1F7420406d2DfC6ee6A6fA746cD5F9</p>
+                                <p id="contract-text">0xc8B13c49...e6A6fA746cD5F9</p>
+                                <button onclick="copy('contract')"></button>
+                            </div>
+                            <input type="checkbox" id="copied-shower">
+                            <p id="copied"> Presale Contract copied! </p>
+                            <p id="explanation">Copy and Send BNB(BSC) to the above Presale Smart Contract Address to
+                                receive the
+                                equivalent FBTC (with conversion rate of 1BNB = 92FBTC). Bonus amounts, depending on
+                                the time you bought on, will be distributed by the end of the presale (if
+                                applicable).</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </section>
+</body>
+
+</html>
