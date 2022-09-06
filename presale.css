@@ -1,0 +1,549 @@
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html,
+body,
+div,
+span,
+applet,
+object,
+iframe,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+blockquote,
+pre,
+a,
+abbr,
+acronym,
+address,
+big,
+cite,
+code,
+del,
+dfn,
+em,
+img,
+ins,
+kbd,
+q,
+s,
+samp,
+small,
+strike,
+strong,
+sub,
+sup,
+tt,
+var,
+b,
+u,
+i,
+center,
+dl,
+dt,
+dd,
+ol,
+ul,
+li,
+fieldset,
+form,
+label,
+legend,
+table,
+caption,
+tbody,
+tfoot,
+thead,
+tr,
+th,
+td,
+article,
+aside,
+canvas,
+details,
+embed,
+figure,
+figcaption,
+footer,
+header,
+hgroup,
+menu,
+nav,
+output,
+ruby,
+section,
+summary,
+time,
+mark,
+audio,
+video {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 100%;
+    font: inherit;
+    vertical-align: baseline;
+}
+
+/* HTML5 display-role reset for older browsers */
+article,
+aside,
+details,
+figcaption,
+figure,
+footer,
+header,
+hgroup,
+menu,
+nav,
+section {
+    display: block;
+}
+
+body {
+    line-height: 1;
+}
+
+ol,
+ul {
+    list-style: none;
+}
+
+blockquote,
+q {
+    quotes: none;
+}
+
+blockquote:before,
+blockquote:after,
+q:before,
+q:after {
+    content: '';
+    content: none;
+}
+
+table {
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+/* ----Start of Heading CSS---  */
+@media (max-width: 480px) {
+    .card-container {
+        flex-direction: column;
+    }
+
+    h2 {
+        text-align: center;
+    }
+}
+
+header {
+    /* height: 100px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background-color: #18191B;
+}
+
+#image-container {
+    display: flex;
+    justify-content: flex-start;
+    width: 40%;
+    height: 100%;
+    align-items: center;
+}
+
+#header-logo {
+    width: 70px;
+    height: 70px;    
+}
+
+li {
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(240, 225, 225);
+    font-size: 1.3rem;
+    font-weight: 700;
+}
+
+.burger-line {
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    margin: 5px;
+    transition-property: transform;
+    transition-duration: 350ms; 
+}
+
+#burger-stack {
+    display: none;
+}
+
+@media (max-width: 860px) {
+    
+    #header-shower:checked ~ header {
+        position:fixed;
+        left:0;
+        right:0;
+        top: 0;
+    }
+
+    #burger-stack {
+        display: inline-block;
+    }
+    header {
+        justify-content: space-between;
+    }
+    #nav-ul {
+        position: fixed;
+        top: 70px;
+        width: 0%;
+        height: 100%;
+        overflow: hidden;
+        left: 0;
+        background-color:#18191bd6;
+        flex-direction: column;
+        justify-content: space-evenly;
+        transition-property: width;
+        transition-duration: 300ms;
+        align-items: center;
+
+    }
+
+    #burger:checked ~ ul {
+        width: 70%;
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(2){
+        display:none;
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(1) {
+        transform: translateY(10px) rotate(225deg);
+    }
+
+    #burger:checked ~ label .burger-line:nth-of-type(3) {
+        transform: rotate(-225deg);
+    }
+
+    li a div {
+        display: none;
+    }
+}
+
+li a div {
+    width: 0;
+    margin-top: 10%;
+    height: 1px;
+    background-color: white;
+    transition-property: width;
+    transition-duration: 200ms;
+}
+
+li a:hover div {
+    width: 100%;
+}
+
+li a:hover {
+    color: white;
+}
+
+input[type=checkbox] {
+    display: none;
+}
+
+/* ----End of Heading CSS---  */
+
+body {
+    background-color: #f2b220;
+    font-family: 'Roboto', sans-serif;
+    color: white;
+}
+
+#main {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 0;
+    overflow-x:auto;
+}
+
+#main-content {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#info {
+    width: 45%;
+    height: fit-content;
+}
+
+#presale {
+    max-width: 50%;
+}
+
+#info h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 5%;
+
+}
+
+#info p {
+    line-height: 1.3;
+    font-size: 1.3rem;
+}
+
+#presale-box {
+    background-color: #111111;
+    /* width: 35rem; */
+    /* height: 400px; */
+    padding: 10% 2%;
+
+}
+
+#info ul, #info li {
+    display: block;
+    width: 100%;
+}
+
+#info li {
+    margin: 5%;
+    font-size: 1.2rem;
+}
+
+#info li::before {
+    display: inline-block;
+    content: "";
+    width: 1em;
+    height: 1em;
+    background-size: 1em;
+    background-image: url(images/correct.svg);
+    margin-right: 1ch;
+}
+
+#whitepaper-button {
+    color: #f2b220;
+    background-color: white;
+    padding: 10px 15px;
+    border: none;
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 20px 0;
+    box-shadow: -1px 12px 12px 0px rgba(0,0,0,0.06);
+    display: block;
+    width: fit-content;
+    transition-property: background-color, transform, border;
+    transition-duration: 200ms;
+}
+
+#whitepaper-button:hover {
+    background-color: #f2b220;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 0.2em 0.3em -0.1em #ffbe0b;
+    border: 1px solid white;
+}
+
+#presale-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    /* padding: 10% 0; */
+}
+
+#presale h1 {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin: 30px 0;
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+#presale h2 {
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+#buy {
+    /* border: 2px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    /* background-color: #18191B; */
+}
+
+#buy h3 {
+    font-size: 2rem;
+    color: white;
+    background-color: #0096c7;
+    width: 100%;
+    text-align: center;
+    font-weight: 500;
+    padding: 10px 0;
+}
+
+#buy #contract {
+    display: none;
+}
+
+#buy button {
+    width: 40px;
+    height: 40px;
+    background-image: url("images/copy.png");
+    background-size: contain;
+    background-color: transparent;
+    background-color: white;
+    border: none;
+    border-radius: 0.5rem;
+    background-repeat: no-repeat;
+    padding: 5%;
+}
+
+#copied {
+    color: #2a9d8f;
+    max-height: 0;
+    overflow: hidden;
+    transition-property: max-height, margin-bottom;
+    transition-duration: 200ms;
+    
+
+}
+
+#copied-shower:checked ~ #copied {
+    max-height: 20px;
+    margin-bottom: 5px;
+}
+
+#copy {
+    margin: 15px 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 0.5rem;
+    width: 100%;
+    background-color: #222324;
+
+
+}
+
+#contract-text {
+    overflow: hidden;
+    text-shadow: none;
+    color: white;
+    width: 80%;
+    margin-top: 0;
+    padding-left: 5px;
+    text-shadow: 0px 3px 3px #adb5b4;
+    font-size: 1rem;
+}
+
+#contract-box {
+    width: 100%;
+}
+
+#explanation {
+    line-height: 1.4;
+    letter-spacing: 0.3px;
+    color: #ababab;
+
+}
+
+#presale-text {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10%;
+}
+
+#presale-text p {
+    font-size: 1.1rem;
+}
+
+#presale-text span {
+    color: red;
+    text-shadow: -3px -3px 8px rgba(255, 0, 0, 0.74);
+}
+
+#contract-text:nth-of-type(2) {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    #main {
+        height: 100%;
+    }
+
+    #main-content {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    #info {
+        width: 100%;
+    }
+
+    #presale {
+        max-width: 100%;
+    }
+
+    #presale h1 {
+        text-align: center;
+    }
+
+    #contract-text:nth-of-type(1) {
+        display: none;
+    }
+
+    #contract-text:nth-of-type(2) {
+        display: inline-block;
+    }
+
+    #info h1 {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 1200px) {
+    #main {
+        height: 100%;
+    }
+    #main-content {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    #info {
+        width: 100%;
+    }
+
+    #presale {
+        max-width: 100%;
+    }
+}
