@@ -420,3 +420,65 @@ input[type="checkbox"] {
     font-weight: 500;
     margin-top: 0.5em;
 }
+
+header {
+    /* height: 100px; */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 10%;
+    background-color: #18191B;
+}
+
+#image-container {
+    display: flex;
+    align-items: flex-start;
+    width: 40%;
+    height: 100%;
+    justify-content: center;
+    flex-direction: column;
+}
+
+#image-container span {
+    color: white;
+    margin-bottom: 10px;
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+#header-logo {
+    width: 70px;
+    height: 70px;    
+}
+
+li {
+    display: inline-block;
+}
+
+ul {
+    list-style: none;
+    width: 60%;
+    display: flex;
+    justify-content: space-evenly;
+}
+
+li a {
+    text-decoration: none;
+    color: rgb(240, 225, 225);
+    font-size: 1.3rem;
+    font-weight: 700;
+
+}
+
+.burger-line {
+    width: 30px;
+    height: 5px;
+    background-color: white;
+    margin: 5px;
+    transition-property: transform;
+    transition-duration: 350ms; 
+}
+
+#burger-stack {
+    display: none;
+}
