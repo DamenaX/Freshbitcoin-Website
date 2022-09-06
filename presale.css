@@ -194,7 +194,7 @@ li a {
     transition-duration: 350ms; 
 }
 
-#burger-stack {
+#burger-menu {
     display: none;
 }
 
@@ -207,7 +207,7 @@ li a {
         top: 0;
     }
 
-    #burger-stack {
+    #burger-menu {
         display: inline-block;
     }
     header {
