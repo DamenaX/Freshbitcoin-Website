@@ -13,6 +13,41 @@
 </head>
 
 <body>
+
+    <script>
+        function isChecked() {
+            if (document.getElementById("burger").checked) {
+                document.getElementById("header-shower").checked = true;
+                document.getElementById("home").style.paddingTop = "100px";
+
+            }
+            else {
+                document.getElementById("header-shower").checked = false;
+                document.getElementById("home").style.paddingTop = "30px";
+            }
+        }
+    </script>
+    <script>
+        function copy(copyId) {
+            let inputElement = document.createElement("input");
+            inputElement.type = "text";
+            let copyText = document.getElementById(copyId).innerHTML;
+            inputElement.value = copyText;
+            document.body.appendChild(inputElement);
+            inputElement.select();
+            document.execCommand('copy');
+            document.body.removeChild(inputElement);
+
+            document.getElementById("alert").style.transition = "200ms";
+            document.getElementById("alert-shower").checked = true;
+
+            setTimeout(function () {
+                document.getElementById("alert-shower").checked = false;
+            }, 1500);
+        }
+    </script>
+
+    <input type="checkbox" id="header-shower">
     <header>
         <div id="image-container">
             <img src="FBTC.png" id="header-logo">
@@ -52,26 +87,27 @@
             <div class="burger-line"></div>
         </label>
     </header>
+
     <div id="home">
         <div id="home-content">
-            <div id="home-text">
-                <h1>FRESH<span>Bitcoin</span></h1>
-                <h1> Bitcoin for everyday people!</h1>
-                <p id="home-p">You missed Bitcoin in 2011, You Missed Ethereum in 2015.
-                    But now is your chance, don't miss FreshBitcoin!</p>
-                <a id="home-button" href="presale.html">Join Presale!</a>
-                <div id="contract-container">
-                    <h4> FreshBitcon Contract: </h4>
-                    <div id="contract-box">
-                        <span id="contract">0x9ff0BB4c1F61F3BBED8d3860e6bDa25DCDe0d679</span>
-                        <p id="contract-text">0x9ff0BB4c1...bDa25DCDe0d679</p>
-                        <button onclick="copy('contract')"></button>
+                <div id="home-text">
+                    <h1>FRESH<span>Bitcoin</span></h1>
+                    <h1> Bitcoin for everyday people!</h1>
+                    <p id="home-p">You missed Bitcoin in 2011, You Missed Ethereum in 2015.
+                        But now is your chance, don't miss FreshBitcoin!</p>
+                    <a id="home-button" href="presale.html">Join Presale!</a>
+                    <div id="contract-container">
+                        <h4> FreshBitcon Contract: </h4>
+                        <div id="contract-box">
+                            <span id="contract">0x9ff0BB4c1F61F3BBED8d3860e6bDa25DCDe0d679</span>
+                            <p id="contract-text">0x9ff0BB4c1...bDa25DCDe0d679</p>
+                            <button onclick="copy('contract')"></button>
+                        </div>
+                        <input type="checkbox" id="alert-shower">
+                        <p id="alert">Contract copied succesfully!</p>
                     </div>
-                    <input type="checkbox" id="alert-shower">
-                    <p id="alert">Contract copied succesfully!</p>
                 </div>
-            </div>
-            <div id="home-img"><img src="images/slider.png"></div>
+                <div id="home-img"><img src="images/slider.png"></div>
         </div>
     </div>
     <section id="about">
