@@ -873,8 +873,9 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 0 10%;
+    padding-top: 10px;
     background-color: #18191B;
-
+    max-height: 54px;
 }
 
 #image-container {
@@ -894,8 +895,8 @@ header {
 }
 
 #header-logo {
-    width: 70px;
-    height: 70px;    
+    width: 60px;
+    height: 60px;    
 }
 
 li {
