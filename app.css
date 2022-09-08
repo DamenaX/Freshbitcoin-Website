@@ -874,6 +874,7 @@ header {
     align-items: center;
     padding: 0 10%;
     background-color: #18191B;
+
 }
 
 #image-container {
@@ -945,7 +946,7 @@ li a {
     }
     #nav-ul {
         position: fixed;
-        top: 70px;
+        top: 60px;
         width: 0%;
         height: 100%;
         overflow: hidden;
