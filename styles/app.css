@@ -196,7 +196,7 @@ body {
 #contract-box button {
     width: 40px;
     height: 40px;
-    background-image: url("images/copy.png");
+    background-image: url("../images/copy.png");
     background-size: contain;
     background-color: transparent;
     background-color: white;
@@ -1003,15 +1003,15 @@ li a:hover {
     position: relative;
 }
 
-.why-tab {
+.why-card {
     display: flex;
     background-color: #222324;
-    padding: 13px 10px;
+    padding: 16px 10px;
     border-radius: 20px;
     margin: 20px;
 }
 
-.why-tab div {
+.why-card div {
     display: flex;
     flex-direction: column;
     flex-wrap: wrap;
@@ -1020,18 +1020,18 @@ li a:hover {
     
 }
 
-.why-tab img {
+.why-card img {
     width: 80px;
     height: 80px;
 }
 
-.why-tab p {
+.why-card p {
     margin-top: 0;
     line-height: 1.2;
     margin-top: 10px;
 }
 
-.why-tab h4 {
+.why-card h4 {
     font-weight: 500;
 }
 
