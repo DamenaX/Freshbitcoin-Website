@@ -5,7 +5,7 @@
     <td><img width="146" height="300" alt="image" src="https://github.com/user-attachments/assets/3b97426d-aa9e-4f62-a098-0e0a8a241122" />
   </tr>
 </table>
-Launch: https://damenax.github.io/Presale-Website-Freshbitcoin/
+Launch: https://damenax.github.io/Freshbitcoin-Website/
 
 ## Freshbitcoin
 This project is the first real website I developed and delievered to a client back in 2022 :) It is/was a presale website for a crypto startup called "Freshbitcoin".
