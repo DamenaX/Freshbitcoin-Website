@@ -1,8 +1,8 @@
 
 <table>
   <tr>
-    <td><img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/60cb0600-1e4d-40ab-9ce4-2e55ec5a537a" />
-    <td><img width="146" height="300" alt="image" src="https://github.com/user-attachments/assets/3b97426d-aa9e-4f62-a098-0e0a8a241122" />
+    <td><img width="700" height="300" alt="image" src="https://github.com/user-attachments/assets/6e4fb8f3-1baf-4d48-82c9-82bc16a7bc4a" />
+    <td><img width="146" height="300" alt="image" src="https://github.com/user-attachments/assets/a55feb12-5041-48da-ae5c-9f8497a6495c" />
   </tr>
 </table>
 Launch: https://damenax.github.io/Freshbitcoin-Website/
